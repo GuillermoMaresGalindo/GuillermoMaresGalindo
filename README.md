@@ -21,7 +21,7 @@ Yes. The median song went from 3:41 in 2015 to 3:24 in 2025, and short songs shr
 | Norise (British American Tobacco) | Business Intelligence Consultant | 2023 |
 | Dportenis | Data Scientist | 2022 – 2023 |
 
-**Education:** Master's in Artificial Intelligence, Tecnológico de Monterrey (expected December 2027) · BSc in Actuarial Science, UANL
+**Education:** Master's in Artificial Intelligence, Tecnológico de Monterrey (expected 2029) · BSc in Actuarial Science, UANL
 
 **Tools:** Claude Code, Python, pandas, scikit-learn, DuckDB, SQL, AWS
 
