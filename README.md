@@ -1,13 +1,13 @@
 # Guillermo Mares
 
-Data scientist and AI engineer in Monterrey, Mexico. I work at PwC. Before that I built sales forecasting models at Cemex.
+Data scientist and AI engineer in Monterrey, Mexico. I work on data engineering at PwC. Before that I built demand forecasting models at Cemex.
 
 [Portfolio](https://portafolio-guillermo-mares.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/guillermo-mares/) · [Tableau](https://public.tableau.com/app/profile/guillermo1314/vizzes) · [Email](mailto:guillermo.mares07@gmail.com)
 
 ## Projects
 
 **[Who fills Mexico's public hospital beds?](https://portafolio-guillermo-mares.vercel.app/projects/health)**
-In 2025, 13% of stays lasted more than 7 days and used 54% of all bed-days. Based on 7.8 million discharges, with a model that flags long stays at admission. [Code](https://github.com/GuillermoMaresGalindo/health-analytics)
+In 2025, 13% of stays lasted more than 7 days and used 54% of all bed-days. For similar operated fractures, the average stay goes from 5 to 14 days depending on the state. Based on 7.8 million official discharge records. [Code](https://github.com/GuillermoMaresGalindo/health-analytics)
 
 **[Are songs getting shorter?](https://portafolio-guillermo-mares.vercel.app/projects/music)**
 Yes. The median song went from 3:41 in 2015 to 3:24 in 2025, and short songs shrank the most. Based on a sample of 14,213 songs. [Code](https://github.com/GuillermoMaresGalindo/music-analytics)
@@ -16,9 +16,9 @@ Yes. The median song went from 3:41 in 2015 to 3:24 in 2025, and short songs shr
 
 | | | |
 |---|---|---|
-| PwC | Senior Associate, Data Scientist | 2026 – present |
-| Cemex | Data Scientist | 2024 – 2026 |
-| Norise (British American Tobacco) | Business Intelligence Consultant | 2023 |
+| PwC | Senior Data Engineer | 2026 – present |
+| Cemex | Senior Data Scientist | 2024 – 2026 |
+| Norise (British American Tobacco) | Business Intelligence Analyst | 2023 – 2024 |
 | Dportenis | Data Scientist | 2022 – 2023 |
 
 **Education:** Master's in Artificial Intelligence, Tecnológico de Monterrey (expected 2029) · BSc in Actuarial Science, UANL
